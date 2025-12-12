@@ -1,0 +1,14 @@
+# Compiled files
+*.o
+decisionTree
+*.dSYM/
+
+# Temporary files
+tree_output_*.txt
+tree*.txt
+
+# Editor files
+.DS_Store
+*.swp
+*~
+
